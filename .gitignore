@@ -1,0 +1,10 @@
+# Archivos compilados
+bin/
+obj/
+
+# Archivo con el contenido guardado (datos personales de uso)
+ultimo_contenido.txt
+
+# Visual Studio
+.vs/
+*.user
